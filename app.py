@@ -1,10 +1,23 @@
 import os
 import streamlit as st
+from PIL import Image
 from langchain_core.messages import HumanMessage, SystemMessage
 from langchain_google_genai import ChatGoogleGenerativeAI
 
+
+# Load and set images in the first place
+header_images = Image.open('assets/banner.png')
+st.image(header_images)
+
 # Title
 st.title("My Financial Planner ChatBot")
+
+st.markdown(
+    """
+    Bot ini membantu kamu membuat rencana keuangan yang dipersonalisasi berdasarkan input pendapatan dan pengeluaran, 
+    serta memberikan jawaban atas masalah finansial spesifikmu :)
+    """
+)
 
 # Subheader
 st.subheader("Data Keuangan Kamu")

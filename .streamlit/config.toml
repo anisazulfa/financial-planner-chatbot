@@ -1,0 +1,10 @@
+[theme]
+primaryColor="#007bff"
+backgroundColor="#1a1a2e"
+secondaryBackgroundColor="#16213e"
+textColor="#ffffff"
+font="sans serif"
+
+[global]
+# Set the default theme to dark
+defaultTheme="dark"
